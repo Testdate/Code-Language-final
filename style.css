@@ -153,3 +153,41 @@ body.splash header,body.splash footer{display:none}
 .term .tc h1{font-size:clamp(1.8rem,7vw,2.6rem);color:#3ddc97;margin:.3em 0}.term .tc h1::before{content:none}
 .term .tc p{color:#8b949e;margin:0 0 18px}.term .tc .btn{background:#3ddc97;color:#04130c}
 @media (prefers-reduced-motion:reduce){.term,.term .ln,.term .tc{animation:none!important;width:100%!important;opacity:1!important}}
+
+/* ---- รูปตัวอย่างในบทเรียน / คลิปท้ายบท / แบบทดสอบสุ่มโจทย์ ---- */
+.figure{margin:18px 0}
+.fig{display:block;width:100%;max-width:640px;height:auto;margin:auto;border:1px solid var(--bd);border-radius:12px}
+.figure figcaption{text-align:center;color:var(--mu);font-size:.85rem;margin-top:8px}
+.vids.lv{margin:20px 0 8px}.vids.lv h2{text-align:left;font-size:1.15rem}.vids.lv>p{text-align:left;font-size:.9rem}
+.qopt{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:8px 0}.qopt>span{color:var(--mu);font-size:.9rem;margin-right:4px}
+.chip{border:1px solid var(--bd);background:var(--pl);color:var(--tx);border-radius:999px;padding:5px 14px;font:inherit;font-size:.85rem;cursor:pointer}
+.chip:hover{border-color:var(--pr)}.chip.on{background:var(--pr);color:var(--on-pr);border-color:var(--pr);font-weight:600}
+.qq{margin:18px 0;padding-bottom:8px;border-bottom:1px dashed var(--bd)}.qq pre{margin:8px 0}
+.qtag{display:inline-block;margin-left:8px;padding:0 10px;border-radius:999px;font-size:.72rem;font-family:var(--mono);border:1px solid var(--bd);color:var(--mu);vertical-align:middle}
+.qtag.t-html{color:#ff7a59;border-color:#ff7a59}.qtag.t-css{color:#39c5cf;border-color:#39c5cf}.qtag.t-js{color:#f5b72e;border-color:#f5b72e}.qtag.t-py{color:#3ddc97;border-color:#3ddc97}
+.qbtns{display:flex;flex-wrap:wrap;gap:10px;margin-top:8px}
+
+/* ---- คลิปสอนในตัวเว็บ ---- */
+.clipbox h2{font-size:1.15rem;margin:22px 0 10px}.clipbox h2 small{color:var(--mu);font-weight:400;font-size:.8rem}
+.clip{border:1px solid var(--bd);border-radius:14px;overflow:hidden;background:#010409}
+.cl-stage{display:grid;grid-template-columns:1fr 1fr;min-height:250px;cursor:pointer}
+.cl-pane{min-width:0;display:flex;flex-direction:column}.cl-pane+.cl-pane{border-left:1px solid var(--bd)}
+.cl-h{padding:6px 12px;font:600 .72rem/1 JetBrains Mono,ui-monospace,Menlo,Consolas,monospace;color:var(--mu);background:#0d1117;border-bottom:1px solid var(--bd);letter-spacing:.04em}
+.cl-code{flex:1;padding:10px 6px;font:13px/1.65 JetBrains Mono,ui-monospace,Menlo,Consolas,"Noto Sans Thai",monospace;overflow:auto;white-space:pre;color:#e6edf3}
+.cl-l{padding:0 8px 0 0;border-left:3px solid transparent}.cl-l.act{background:rgba(57,197,207,.1);border-left-color:var(--ac)}
+.cl-l .no{display:inline-block;width:2.2em;text-align:right;margin-right:10px;color:#6e7681;user-select:none}
+.cl-empty{color:var(--mu);padding:12px;white-space:normal}
+.cur{color:var(--pr);animation:clb 1s steps(2) infinite}@keyframes clb{50%{opacity:0}}
+.h-k1{color:#ff7a59}.h-s{color:#3ddc97}.h-n{color:#f5b72e}.h-p{color:#39c5cf}.h-k{color:#c792ea}.h-c{color:#6e7681}.h-f{color:#82aaff}
+.cl-out{flex:1;min-height:200px;background:#fff;display:flex}.cl-if{flex:1;width:100%;height:100%;min-height:200px;border:0;background:#fff;border-radius:0}
+.cl-con{flex:1;background:#010409;color:#e6edf3;font:13px/1.7 JetBrains Mono,ui-monospace,Menlo,Consolas,"Noto Sans Thai",monospace;padding:0 14px 10px;white-space:pre-wrap;overflow:auto}
+.cl-con-h{color:var(--mu);margin:8px 0 6px;font-size:.78rem}.cl-con .in{color:#f5b72e}
+.cl-cap{padding:12px 16px;background:#0d1117;border-top:1px solid var(--bd);min-height:3.6em;font-size:1rem;line-height:1.6;text-align:center}
+.cl-ctl{display:flex;align-items:center;gap:10px;padding:8px 12px;background:#161b22;border-top:1px solid var(--bd)}
+.cl-ctl button,.cl-ctl select{border:1px solid var(--bd);background:var(--pl);color:var(--tx);border-radius:8px;padding:6px 12px;font:inherit;cursor:pointer}
+.cl-ctl button:hover{border-color:var(--pr)}.cl-ctl input[type=range]{flex:1;min-width:0;accent-color:var(--pr)}
+.cl-ctl span{color:var(--mu);font:.78rem JetBrains Mono,ui-monospace,monospace;white-space:nowrap}
+.cl-tip{color:var(--mu);font-size:.82rem;margin:8px 2px 0}
+details.vids.lv{border:1px solid var(--bd);border-radius:12px;padding:10px 14px;margin:18px 0;background:var(--card)}
+details.vids.lv summary{cursor:pointer;font-weight:600}details.vids.lv[open] summary{margin-bottom:8px}
+@media(max-width:640px){.cl-stage{grid-template-columns:1fr}.cl-pane+.cl-pane{border-left:0;border-top:1px solid var(--bd)}.cl-ctl{flex-wrap:wrap}.cl-ctl input[type=range]{flex-basis:100%;order:5}}
